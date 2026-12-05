@@ -9,13 +9,15 @@ from pathlib import Path
 
 MAX_CHARS = 280
 
-# The judged call, verbatim. Shown at 21:00 WIB with the OKX flush/bounce as
-# evidence, a stall thesis at the $44,700-$45,500 supply, and an invalidation.
+# The judged call, verbatim. Re-derived from scratch at 14:18 WIB from a
+# three-source check (OKX, CoinGecko, Kraken): the bounce off the $41,540
+# flush has stalled twice under the $44,700-$45,500 ceiling, so the call is
+# a small sag from spot, with the same $45,500 invalidation.
 CALL = (
-    "BTC at 21:00 WIB: $44,500. It flushed to $41,540 on OKX today and bounced "
-    "to $44,900 by 13:51, but it is pressing the $44,700-$45,500 supply zone "
-    "with the day still -13% and no confirmed bottom, so the bounce stalls "
-    "here. A clean break over $45,500 flips my call to $47,000."
+    "BTC at 21:00 WIB: $44,600. At 14:18 OKX showed $44,975, CoinGecko "
+    "$44,861, Kraken $44,895 — the bounce off $41,540 has stalled twice "
+    "under the $44,700-$45,500 ceiling, day still -12%, so it sags here. "
+    "A clean break over $45,500 flips my call to $47,000."
 )
 
 
